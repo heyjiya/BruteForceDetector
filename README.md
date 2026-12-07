@@ -70,4 +70,10 @@ This project uses simulated login records for educational purposes. It analyzes 
 ## Author
 Jiya Kumari 
 
+## Project Output
+
+Here is a screenshot of the program running and detecting suspicious login activity.
+
+![Brute Force Detection Output](brute-force-output.png)
+
 Developed as a Python Cybersecurity Learning Project.
